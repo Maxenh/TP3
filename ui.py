@@ -285,3 +285,4 @@ class AnimationWindow (QWidget):
         
         
         self.setLayout(self.layout) 
+# correction
